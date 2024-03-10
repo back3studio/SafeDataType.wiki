@@ -1,2 +1,2 @@
-Welcome to the SafeDataType wiki!
-我能输入中文吗?
+Welcome to the SafeDataType wiki!\n
+This is a wiki of the SafeDataType.
